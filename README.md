@@ -20,7 +20,7 @@ Rather than treating an AI's answer as a discovery, the project asks: **What pre
 
 **Example:** Suppose a small local AI model proposes a new rule for predicting an outcome. Veritas Origin's research process would require a test that distinguishes that rule from simpler alternatives, evaluate it on cases not used to formulate the rule, and retain the raw results—even if the hypothesis fails. It would not call the rule a discovery merely because the model generated convincing explanations.
 
-**Current limits:** Veritas Origin is an **early research prototype, not a validated autonomous scientist or production system**. The DPC-001 study-design checker described below is experimental, with failed evaluations retained; the README's DPC-001 results refer to unmerged PRs rather than functionality established on `main`. Autonomous proposals do not authorize experiments, code changes, or deployment. The connected projects named below are independent research inputs, not integrated or validated components.
+**Current limits:** Veritas Origin is an **early research prototype, not a validated autonomous scientist or production system**. The DPC-001 study-design checker described below is experimental, with failed evaluations retained; its v0.2 files are on `main` (PR #25), which records them and does not validate them. Autonomous proposals do not authorize experiments, code changes, or deployment. The connected projects named below are independent research inputs, not integrated or validated components.
 
 Objectives:
 - Generate falsifiable research hypotheses.
@@ -34,7 +34,7 @@ Autonomous proposals are not authorization to deploy changes.
 
 ## Current research status: DPC-001 (as of 2026-10-09)
 
-DPC-001 is a *precheck*: before a study runs, it sorts the study's design into one of six labels, so weak or misleading experiments are caught early. Everything below is on PR [#25](https://github.com/holland202/veritas-origin/pull/25) (v0.2) and PR [#24](https://github.com/holland202/veritas-origin/pull/24) (v0.1), and none of it is merged into the code on `main`.
+DPC-001 is a *precheck*: before a study runs, it sorts the study's design into one of six labels, so weak or misleading experiments are caught early. v0.2 is on `main` (PR [#25](https://github.com/holland202/veritas-origin/pull/25)); v0.1 is on PR [#24](https://github.com/holland202/veritas-origin/pull/24), not merged.
 
 | Item | Status |
 |---|---|
